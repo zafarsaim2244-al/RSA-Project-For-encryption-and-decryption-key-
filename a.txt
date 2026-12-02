@@ -1,0 +1,9 @@
+g++ -std=c++17 -O2 rsa.cpp test_rsa.cpp -o test_rsa
+.\test_rsa
+
+
+g++ -std=c++17 -O2 rsa.cpp demo.cpp -o demo
+.\demo
+
+
+43 59 13
